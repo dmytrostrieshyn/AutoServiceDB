@@ -3,7 +3,7 @@ const path = require("path");
 const { MongoClient, ObjectId } = require("mongodb"); 
 
 const app = express();
-const PORT = 5000;
+const PORT = process.env.PORT || 5000;
 
 const uri = "mongodb+srv://dimamusike_db_user:mNYZIqxw55j6ujIl@cluster0.otuwye4.mongodb.net/AutoServiceDB?retryWrites=true&w=majority";
 const client = new MongoClient(uri);
